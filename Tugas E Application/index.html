@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meja Redaksi</title>
+  <meta name="description" content="Prototipe client web yang mengonsumsi JSONPlaceholder REST API dengan operasi CRUD penuh: lihat, tulis, sunting, dan hapus entri.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232F5D50'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' fill='%23FAF8F3' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://jsonplaceholder.typicode.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#konten-utama">Langsung ke konten utama</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <h1>Meja Redaksi</h1>
+    </div>
+  </header>
+
+  <main id="konten-utama">
+    <section class="panel form-panel" aria-labelledby="form-heading">
+      <h2 id="form-heading">Tulis Entri</h2>
+      <form id="post-form" novalidate>
+        <div class="field">
+          <label for="title">Judul</label>
+          <input type="text" id="title" name="title" maxlength="120" required autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="body">Isi</label>
+          <textarea id="body" name="body" rows="5" maxlength="500" required></textarea>
+        </div>
+        <div class="field field-inline">
+          <label for="userId">ID Penulis</label>
+          <input type="number" id="userId" name="userId" min="1" max="10" value="1" required>
+        </div>
+        <div class="form-actions">
+          <button type="submit" id="submit-btn" class="btn btn-primary">Simpan Entri</button>
+          <button type="button" id="cancel-btn" class="btn btn-ghost" hidden>Batalkan</button>
+        </div>
+      </form>
+      <p id="status-msg" class="status-msg" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="panel list-panel" aria-labelledby="list-heading">
+      <div class="list-header">
+        <h2 id="list-heading">Daftar Entri</h2>
+        <div class="search-field">
+          <label for="search" class="visually-hidden">Cari berdasarkan judul</label>
+          <input type="search" id="search" placeholder="Cari judul…">
+        </div>
+      </div>
+      <p id="empty-msg" class="empty-msg" hidden>Tidak ada entri yang cocok.</p>
+      <ul id="post-list" class="post-list" aria-busy="true"></ul>
+      <div class="list-footer">
+        <button type="button" id="load-more-btn" class="btn btn-secondary" hidden>Muat lebih banyak</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>A2 KELOMPOK 2</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
