@@ -789,7 +789,7 @@ footer .footer-brand {
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
                     </div>
                     <div class="feat-title">Advanced Tools</div>
-                    <div class="feat-desc">Dilengkapi generator Barcode, QR Code, dan dukungan Multi-language (UTF-8) untuk kebutuhan dokumen internasional.</div>
+                    <div class="feat-desc">Dilengkapi generator Barcode, QR Code, dan dukungan Multi-language (UTF-8) untuk kebutuhan dokumen internasional</div>
                 </div>
             </div>
         </section>
