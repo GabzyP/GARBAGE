@@ -17,7 +17,7 @@ for ($i = 1; $i <= 10; $i++) {
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Tabel Faktorial</title>
+    <title>Tabel Faktorial.</title>
     <style>
         table {
             border-collapse: separate;
