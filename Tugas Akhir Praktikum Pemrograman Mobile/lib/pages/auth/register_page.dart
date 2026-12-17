@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+
 import '../../services/api_service.dart';
 
 class RegisterPage extends StatefulWidget {
@@ -36,7 +37,7 @@ class _RegisterPageState extends State<RegisterPage> {
                 style: TextStyle(fontSize: 26, fontWeight: FontWeight.bold),
               ),
               const Text(
-                "Silakan daftar untuk melanjutkan",
+                "Daftar untuk melanjutkan",
                 style: TextStyle(color: Color.fromARGB(255, 12, 12, 12)),
               ),
               const SizedBox(height: 30),
