@@ -27,7 +27,7 @@
     <div class="hero-content">
         <p class="hero-tagline">Pengalaman Menginap Premium</p>
         <h1 class="hero-title">Pesan Kamar<br>Hotel Online</h1>
-        <p class="hero-desc">Isi formulir di bawah ini untuk melakukan pemesanan. <br>Kami siap memberikan layanan terbaik untuk kenyamanan Anda.</p>
+        <p class="hero-desc">Isi formulir di bawah ini untuk melakukan pemesanan <br>Kami siap memberikan layanan terbaik untuk kenyamanan Anda.</p>
         <a href="#form-section" class="btn-hero">Mulai Pemesanan &darr;</a>
     </div>
 </section>
