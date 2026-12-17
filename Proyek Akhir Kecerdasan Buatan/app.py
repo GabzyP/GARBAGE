@@ -25,7 +25,7 @@ def generate_saran(data, prediksi, label):
     hd      = int(data['heart_disease'])
     smoking = data['smoking_history']
 
-    # Data gaya hidup dari langkah 7, 8, 9
+    # Data gaya hidup dari langkah 7, 8, 9.
     activity = data.get('activity', 'SEDANG')
     diet     = data.get('diet', '')
     alcohol  = data.get('alcohol', 'never')
