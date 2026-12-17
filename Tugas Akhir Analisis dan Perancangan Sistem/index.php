@@ -25,7 +25,7 @@ $transaksi_terbaru = $conn->query("
     LIMIT 7
 ");
 
-// ── Grafik 7 hari terakhir ──
+// ── Grafik 7 hari terakhir ─
 $chart_data = [];
 for ($i = 6; $i >= 0; $i--) {
     $date  = date('Y-m-d', strtotime("-$i days"));
