@@ -1,6 +1,6 @@
 # 😁Responsi AI
 
-Repositori ini berisi Responsi untuk mata kuliah Kecerdasan Buatan. Proyek ini berfokus pada perancangan dan pengoptimalan model *Machine Learning* menggunakan arsitektur *Convolutional Neural Network* (CNN) berbasis **PyTorch** untuk mengklasifikasikan gambar hewan ke dalam 3 kategori: **Cat, Dog, dan Wild**.
+Repositori ini berisi Responsi untuk mata kuliah Kecerdasan Buatan. Proyek ini berfokus pada perancangan dan pengoptimalan model *Machine Learning* menggunakan arsitektur *Convolutional Neural Network* (CNN) berbasis **PyTorch** untuk mengklasifikasikan gambar hewan ke dalam 3 kategori: **Cat, Dog, dan Wild**
 
 Selain tahap *training* model, proyek ini juga mencakup tahap *Deployment* ke dalam bentuk aplikasi web antarmuka sederhana menggunakan **Flask**.
 
